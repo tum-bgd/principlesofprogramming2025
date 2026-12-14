@@ -1,1 +1,5 @@
 *.h5 
+cities.csv 
+prague_50_min.dat 
+user.db 
+users.db 
